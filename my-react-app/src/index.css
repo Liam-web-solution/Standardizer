@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@keyframes spin360 {
+  0% {
+    transform: rotate(3.6deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
