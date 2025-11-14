@@ -9,5 +9,5 @@ export default defineConfig({
     tailwindcss()
 
   ],
-  base: "/Standardizer"
+  base: "/Chemstandardiser"
 })
